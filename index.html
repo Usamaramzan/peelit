@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Peel it! - Sticker art ASMR</title>
+<meta name="description" content="A satisfying ASMR sticker-peeling hypercasual game.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="stage">
+    <div id="frame">
+      <canvas id="game-canvas"></canvas>
+
+      <div id="top-bar">
+        <button id="back-btn" class="icon-btn" aria-label="Back to levels">←</button>
+        <div id="level-name">Level</div>
+        <button id="mute-btn" class="icon-btn" aria-label="Mute">🔊</button>
+      </div>
+
+      <div id="screen-select" class="screen">
+        <div class="screen-inner">
+          <h1 class="title">peel it!</h1>
+          <p class="subtitle">sticker art asmr</p>
+          <div id="level-grid" class="level-grid"></div>
+        </div>
+      </div>
+
+      <div id="screen-complete" class="screen">
+        <div class="screen-inner complete-card">
+          <div class="sparkle">✨</div>
+          <h2 id="complete-title">Level complete!</h2>
+          <div id="complete-stars" class="stars-row"></div>
+          <div class="button-row">
+            <button id="replay-btn" class="pill-btn secondary">Replay</button>
+            <button id="next-btn" class="pill-btn primary">Next →</button>
+          </div>
+          <button id="menu-btn" class="text-link">All levels</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/sdk.js"></script>
+  <script src="js/save.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/particles.js"></script>
+  <script src="js/sticker.js"></script>
+  <script src="js/levels.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
